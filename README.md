@@ -1,16 +1,74 @@
-# React + Vite
+# FitLab Smart
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Aplicação web em React para [DESCREVA EM UMA FRASE O QUE O PROJETO FAZ, ex.: apoiar o acompanhamento nutricional e a escolha de produtos].
 
-Currently, two official plugins are available:
+## Tecnologias
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- [React](https://react.dev/) 19
+- [Vite](https://vite.dev/) 8
+- [Tailwind CSS](https://tailwindcss.com/) 4
+- [Lucide React](https://lucide.dev/) (ícones)
+- [Oxlint](https://oxc.rs/docs/guide/usage/linter) (lint)
 
-## React Compiler
+## Pré-requisitos
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- [Node.js](https://nodejs.org/) (versão LTS recomendada)
+- npm (já vem com o Node.js)
 
-## Expanding the Oxlint configuration
+## Como rodar o projeto
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```bash
+# 1. Clone o repositório
+git clone https://github.com/Dev-JulioO/fitlab-smart.git
+
+# 2. Entre na pasta
+cd fitlab-smart
+
+# 3. Instale as dependências
+npm install
+
+# 4. Inicie o servidor de desenvolvimento
+npm run dev
+```
+
+Depois, abra no navegador o endereço exibido no terminal (normalmente `http://localhost:5173`).
+
+## Scripts disponíveis
+
+| Comando           | Descrição                                   |
+| ----------------- | ------------------------------------------- |
+| `npm run dev`     | Inicia o servidor de desenvolvimento        |
+| `npm run build`   | Gera a versão de produção na pasta `dist`   |
+| `npm run preview` | Visualiza localmente a build de produção    |
+| `npm run lint`    | Executa o Oxlint para checar o código       |
+
+## Estrutura do projeto
+
+```
+fitlab-smart/
+├── public/              # Arquivos estáticos (favicon, ícones)
+├── src/
+│   ├── assets/          # Imagens e SVGs
+│   ├── data/
+│   │   └── produtos.js  # Dados dos produtos
+│   ├── lib/
+│   │   ├── nutricao.js       # Funções de cálculo/lógica nutricional
+│   │   └── nutricao.test.js  # Testes da lógica nutricional
+│   ├── App.jsx          # Componente raiz
+│   ├── FitLabSmart.jsx  # Componente principal da aplicação
+│   ├── config.js        # Configurações
+│   ├── main.jsx         # Ponto de entrada
+│   └── index.css        # Estilos globais (Tailwind)
+├── index.html
+├── vite.config.js
+└── package.json
+```
+
+## Autores
+
+| Nome                                | Matrícula |
+| ----------------------------------- | --------- |
+| Julio Rodrigues Alves               | 04158882  |
+| Osvaldo Marcelo Dos Santos Castro   | 04153974  |
+
+GitHub: [@Dev-JulioO](https://github.com/Dev-JulioO)
