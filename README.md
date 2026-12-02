@@ -15,6 +15,11 @@ Aplicação web em React para [DESCREVA EM UMA FRASE O QUE O PROJETO FAZ, ex.: a
 - [Node.js](https://nodejs.org/) (versão LTS recomendada)
 - npm (já vem com o Node.js)
 
+## Demonstração
+
+[▶ Assistir ao vídeo](docs/Video.mp4)
+
+
 ## Como rodar o projeto
 
 ```bash
